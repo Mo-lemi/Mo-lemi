@@ -90,12 +90,12 @@ I build practical things with **Python** and **AI**: fraud-detection tools, simu
 ## Hackathons & Competitions
 
 - **Campus Game Jam with BBD:** built [**Echoes and Reflections**](https://github.com/Mo-lemi/Echoes-and-Reflections-Jigsaw-Puzzle) a JigSaw puzzle game.
-- **Dev3Pack Hackathon 2026:** 3rd in South Africa (honorable mention) in the November edition with [**BorderFlowAI**](https://github.com/Mo-lemi/BorderFlowAI), up from 7th in the May edition.
+- **Dev3Pack Hackathon 2026:** 🏅 Placed **7th nationally** in the May 2026 edition **and**🥉 placed **3rd nationally** (honorable mention) in the Nov 2026 edition with [**BorderFlowAI**](https://github.com/Mo-lemi/BorderFlowAI), up from 7th in the May edition.
 - **Entelect Hack&lt;IT&gt; 2026:** 60th of 489 when the leaderboard froze, with a Python simulation solver.
 - **Entelect University Cup 2026** (game bots).
-- **HackerRank Orchestrate (Sept 2026):** ranked #719 of 3,062 globally, building autonomous AI agents.
-- **HackerRank Orchestrate (Oct 2026):** ranked #563 of 4,090, built an AI agent that audits whether a user's personal data was actually deleted.
-- **Monkey & River Hackathon 2026:** Top 100 individual placement
+- **HackerRank Orchestrate (Sept 2026):** ranked **719 of 3,062 globally**, building autonomous AI agents.
+- **HackerRank Orchestrate (Oct 2026):** ranked **563 of 4,090**, built an AI agent that audits whether a user's personal data was actually deleted.
+- **Monkey & River Hackathon 2026:**  ranking **Top 100 out of 1,200+** in the Monkey & River Hackathon.
 - **UNESCO Youth Hackathon:** built [**Qhaphela**](https://github.com/Mo-lemi/Qhaphela-Know-before-you-apply) with [**Sizwe Marole**](https://github.com/SizweMarole-21389).
 - **GirlCode Hackathon 2026:** a 30-hour build sprint with my team
 - **FNB App of The Year Hackathon 2026:** built [**Madi**](https://github.com/Mo-lemi/FNB-App-Of-The-Year-Financial-Inclusion-and-Money-Confidence).
@@ -107,7 +107,7 @@ I build practical things with **Python** and **AI**: fraud-detection tools, simu
 ## Experience & Community
 
 - **Placement Facilitator** · [WeThinkCode_](https://www.wethinkcode.co.za/) (Oct 2025 – Aug 2026)
-- **Data Science Mentee** · [**WTM Bambili**](https://www.linkedin.com/company/wtm-bambili/posts/?feedView=all) Tech Mentorship 2026 (Aug 2026 - Nov 2026). 🏅 [**Top 3 mentee**](https://lnkd.in/p/dJPv2DDk) in the Data Science track
+- **Data Science Mentee** · [**WTM Bambili**](https://www.linkedin.com/company/wtm-bambili/posts/?feedView=all) Tech Mentorship 2026 (Aug 2026 - Nov 2026). 🏅 [**Top 3 mentee**](https://lnkd.in/p/dJPv2DDk) in the Data Science track.
 - **Data Science Intern** · [**AnalystLab Africa**](https://www.linkedin.com/company/analystlab-africa/posts/?feedView=all) (Oct 2026 – present)
 
 ## Education
