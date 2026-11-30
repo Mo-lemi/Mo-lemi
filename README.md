@@ -36,7 +36,7 @@ I build practical things with **Python** and **AI**: fraud-detection tools, simu
 ## Artificial Intelligence (AI) Projects
 | Project | What it is | Built with |
 | :--- | :--- | :--- |
-| [**BorderFlowAI**](https://github.com/Mo-lemi/BorderFlowAI) | Pre-clearance assistant that checks cargo declarations and documents for fraud at South African borders. The final verdict comes from rule-based checks, not the LLM. 🥉 **3rd nationally** (honorable mention), Dev3Pack Hackathon Nov 2026, up from 7th in May. | Python · Streamlit · Gemini API · ElevenLabs API · Solana · Pydantic · pytest · Docker |
+| [**BorderFlowAI**](https://github.com/Mo-lemi/BorderFlowAI) | Pre-clearance assistant that checks cargo declarations and documents for fraud at South African borders. The final verdict comes from rule-based checks, not the LLM.<br><br>• 🏅 Placed **7th nationally**, Dev3Pack Hackathon May 2026<br>• 🥉 Placed **3rd nationally** (honorable mention), Dev3Pack Hackathon Nov 2026 | Python · Streamlit · Gemini API · ElevenLabs API · Solana · Pydantic · pytest · Docker · FireCrawl|
 
 ## Data Science and Machine Learning Projects
 
