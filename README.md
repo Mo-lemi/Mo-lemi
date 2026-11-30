@@ -36,7 +36,7 @@ I build practical things with **Python** and **AI**: fraud-detection tools, simu
 ## Artificial Intelligence (AI) Projects
 | Project | What it is | Built with |
 | :--- | :--- | :--- |
-| [**BorderFlowAI**](https://github.com/Mo-lemi/BorderFlowAI) | Pre-clearance assistant that checks cargo declarations and documents for fraud at South African borders. The final verdict comes from rule-based checks, not the LLM. 🏅 **7th nationally**, Dev3Pack Hackathon. | Python · Streamlit · Gemini API · ElevenLabs API · Solana · Pydantic · pytest · Docker |
+| [**BorderFlowAI**](https://github.com/Mo-lemi/BorderFlowAI) | Pre-clearance assistant that checks cargo declarations and documents for fraud at South African borders. The final verdict comes from rule-based checks, not the LLM. 🥉 **3rd nationally** (honorable mention), Dev3Pack Hackathon Nov 2026, up from 7th in May. | Python · Streamlit · Gemini API · ElevenLabs API · Solana · Pydantic · pytest · Docker |
 
 ## Data Science and Machine Learning Projects
 
@@ -90,7 +90,7 @@ I build practical things with **Python** and **AI**: fraud-detection tools, simu
 ## Hackathons & Competitions
 
 - **Campus Game Jam with BBD:** built [**Echoes and Reflections**](https://github.com/Mo-lemi/Echoes-and-Reflections-Jigsaw-Puzzle) a JigSaw puzzle game.
-- **Dev3Pack Hackathon 2026:** 7th in South Africa with [**BorderFlowAI**](https://github.com/Mo-lemi/BorderFlowAI).
+- **Dev3Pack Hackathon 2026:** 3rd in South Africa (honorable mention) in the November edition with [**BorderFlowAI**](https://github.com/Mo-lemi/BorderFlowAI), up from 7th in the May edition.
 - **Entelect Hack&lt;IT&gt; 2026:** 60th of 489 when the leaderboard froze, with a Python simulation solver.
 - **Entelect University Cup 2026** (game bots).
 - **HackerRank Orchestrate (Sept 2026):** ranked #719 of 3,062 globally, building autonomous AI agents.
