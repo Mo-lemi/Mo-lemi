@@ -93,7 +93,7 @@ I build practical things with **Python**, **AI** and **Data Science**: fraud-det
 ## Hackathons & Competitions
 
 - **Campus Game Jam with BBD 2026:** built [**Echoes and Reflections**](https://github.com/Mo-lemi/Echoes-and-Reflections-Jigsaw-Puzzle) a JigSaw puzzle game.
-- **Dev3Pack Global Hackathon 2026:** 🏅 Placed **7th nationally** in the May 2026 edition **and**🥉 placed **3rd nationally** (honorable mention) in the Nov 2026 edition with [**BorderFlowAI**](https://github.com/Mo-lemi/BorderFlowAI), up from 7th in the May edition.
+- **Dev3Pack Global Hackathon 2026:** 🏅 Placed **7th nationally** in the May 2026 edition **and**🥉 placed **3rd nationally** in the Nov 2026 edition with [**BorderFlowAI**](https://github.com/Mo-lemi/BorderFlowAI), up from 7th in the May edition.
 - **Entelect Hack&lt;IT&gt; 2026:** 60th of 489 when the leaderboard froze, with a Python simulation solver.
 - **Entelect University Cup 2026** (game bots).
 - **HackerRank Orchestrate (Sept 2026):** ranked **719 of 3,062 globally**, building autonomous AI agents.
