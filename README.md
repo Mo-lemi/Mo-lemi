@@ -91,18 +91,20 @@ I build practical things with **Python**, **AI** and **Data Science**: fraud-det
 ---
 
 ## Hackathons & Competitions
+- **FNB App of The Year Hackathon October 2026:** built [**Madi**](https://github.com/Mo-lemi/FNB-App-Of-The-Year-Financial-Inclusion-and-Money-Confidence).
+- **Campus Game Jam with BBD 13 July 2026:** built [**Echoes and Reflections**](https://github.com/Mo-lemi/Echoes-and-Reflections-Jigsaw-Puzzle) a JigSaw puzzle game.
+- **GirlCode In-Person Hackathon August 2026:** a 30-hour build sprint with my team. Built [**GlucoAlert**](https://github.com/Asilindile06/GlucoAlert).
 
-- **Campus Game Jam with BBD 2026:** built [**Echoes and Reflections**](https://github.com/Mo-lemi/Echoes-and-Reflections-Jigsaw-Puzzle) a JigSaw puzzle game.
-- **Dev3Pack Global Hackathon 2026:** 🏅 Placed **7th nationally** in the May 2026 edition **and**🥉 placed **3rd nationally** in the Nov 2026 edition with [**BorderFlowAI**](https://github.com/Mo-lemi/BorderFlowAI), up from 7th in the May edition.
-- **Entelect Hack&lt;IT&gt; 2026:** 60th of 489 when the leaderboard froze, with a Python simulation solver.
-- **Entelect University Cup 2026** (game bots).
-- **HackerRank Orchestrate (Sept 2026):** ranked **719 of 3,062 globally**, building autonomous AI agents.
-- **HackerRank Orchestrate (Oct 2026):** ranked **563 of 4,090**, built an AI agent that audits whether a user's personal data was actually deleted.
-- **Monkey & River Hackathon 2026:**  ranking **Top 100 out of 1,200+** in the Monkey & River Hackathon.
-- **UNESCO Youth Hackathon 2026:** built [**Qhaphela**](https://github.com/Mo-lemi/Qhaphela-Know-before-you-apply) with [**Sizwe Marole**](https://github.com/SizweMarole-21389).
-- **GirlCode Hackathon 2026:** a 30-hour build sprint with my team. Built [**GlucoAlert**](https://github.com/Asilindile06/GlucoAlert).
-- **FNB App of The Year Hackathon 2026:** built [**Madi**](https://github.com/Mo-lemi/FNB-App-Of-The-Year-Financial-Inclusion-and-Money-Confidence).
-- **Zindi Sasol Customer Value Recruitment Challenge**
+### AI and Data hackathons
+---
+- **Dev3Pack Global Online Hackathon 2026:** 🏅 Placed **7th nationally** in the May 2026 edition **and**🥉 placed **3rd nationally** in the Nov 2026 edition with [**BorderFlowAI**](https://github.com/Mo-lemi/BorderFlowAI), up from 7th in the May edition.
+- **HackerRank Orchestrate (Oct 2026):** ranked **563 of 4,090**, built an AI agent that audits whether a user's personal data was actually deleted. I ranked #563 of 4090 participants globally.
+- [**Zindi Sasol Customer Value Recruitment Challenge October 2026**](https://github.com/Mo-lemi/Zindi-s-Sasol-Customer-Value-Recruitment-Challenge) : I ranked 50th out of 144 active participants (top 50%). 
+- **HackerRank Orchestrate (Sept 2026):** ranked **719 of 3,062 globally**, building autonomous AI agents. Built an [**Buy or Wait: Autonomous Financial Decision Agent**](https://github.com/Mo-lemi/hackerrank-orchestrate-september26). I ranked #719 out of 3,062 participants globally.
+- [**Entelect Hack&lt;IT&gt;**](https://github.com/Mo-lemi/Entelect-Hack-It-Hackthon) 12 September 2026: I ranked 60th of 489 participants when the leaderboard froze, with a Python simulation solver.
+- **Entelect University Cup 22 August 2026**
+- **UNESCO Youth Hackathon August 2026:** built [**Qhaphela**](https://github.com/Mo-lemi/Qhaphela-Know-before-you-apply) with [**Sizwe Marole**](https://github.com/SizweMarole-21389).
+- **Monkey & River Hackathon 25 June 2026:**  ranking **Top 100 out of 1,200+** in the Monkey & River Hackathon. Was in Team [**Cipherions**](https://github.com/MnR-Hackathon-Group-A/cipherions) and ranked #16 in the second stage of the hackathon.
 
 
 ---
