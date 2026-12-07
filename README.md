@@ -99,7 +99,7 @@ I build practical things with **Python**, **AI** and **Data Science**: fraud-det
 ---
 - **Dev3Pack Global Online Hackathon 2026:** 🏅 Placed **7th nationally** in the May 2026 edition **and**🥉 placed **3rd nationally** in the Nov 2026 edition with [**BorderFlowAI**](https://github.com/Mo-lemi/BorderFlowAI), up from 7th in the May edition.
 - **HackerRank Orchestrate (Oct 2026):** ranked **563 of 4,090**, built an AI agent that audits whether a user's personal data was actually deleted. I ranked #563 of 4090 participants globally.
-- [**Zindi Sasol Customer Value Recruitment Challenge October 2026**](https://github.com/Mo-lemi/Zindi-s-Sasol-Customer-Value-Recruitment-Challenge) : I ranked 50th out of 144 active participants (top 50%). 
+- [**Zindi Sasol Customer Value Recruitment Challenge October 2026**](https://github.com/Mo-lemi/Zindi-s-Sasol-Customer-Value-Recruitment-Challenge) : I ranked 52th out of 144 active participants. 
 - **HackerRank Orchestrate (Sept 2026):** ranked **719 of 3,062 globally**, building autonomous AI agents. Built an [**Buy or Wait: Autonomous Financial Decision Agent**](https://github.com/Mo-lemi/hackerrank-orchestrate-september26). I ranked #719 out of 3,062 participants globally.
 - [**Entelect Hack&lt;IT&gt;**](https://github.com/Mo-lemi/Entelect-Hack-It-Hackthon) 12 September 2026: I ranked 60th of 489 participants when the leaderboard froze, with a Python simulation solver.
 - **Entelect University Cup 22 August 2026**
